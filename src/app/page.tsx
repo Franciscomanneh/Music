@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <div className="relative min-h-screen w-full bg-background font-body text-foreground">
       <Image
-        src="https://storage.googleapis.com/project-spark-302922.appspot.com/97e51c8a-4467-4251-8777-698a9641d40c"
+        src="https://sl.bing.net/gumq672A0VE"
         alt="Background image"
         fill
         className="object-cover object-center"
