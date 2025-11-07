@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "album-art-1",
+      "description": "Abstract colorful geometric shapes",
+      "imageUrl": "https://images.unsplash.com/photo-1488972685288-c3fd157d7c7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhYnN0cmFjdCUyMGdlb21ldHJpY3xlbnwwfHx8fDE3NjI0OTQ1MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract geometric"
+    },
+    {
+      "id": "album-art-2",
+      "description": "Serene landscape with a misty forest",
+      "imageUrl": "https://images.unsplash.com/photo-1705747894563-f47ca490bca4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzZXJlbmUlMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzYyNDc1NDI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "serene landscape"
+    },
+    {
+      "id": "album-art-3",
+      "description": "Neon-lit city street at night",
+      "imageUrl": "https://images.unsplash.com/photo-1533577116850-9cc66cad8a9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bmVvbiUyMGNpdHl8ZW58MHx8fHwxNzYyNDg2ODQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neon city"
+    },
+    {
+      "id": "album-art-4",
+      "description": "A close-up of a vintage vinyl record player",
+      "imageUrl": "https://images.unsplash.com/photo-1516314774844-26f6888144e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2aW50YWdlJTIwcmVjb3JkfGVufDB8fHx8MTc2MjQ4MzkxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage record"
+    }
+  ]
 }
