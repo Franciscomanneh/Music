@@ -9,28 +9,28 @@ export type Song = {
 export const songs: Song[] = [
   {
     id: 1,
-    title: "Ambient Chill",
-    artist: "Lesfm",
+    title: "Gambiam Dream",
+    artist: "ST",
     image: "album-art-1",
     audioSrc: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
   },
   {
     id: 2,
-    title: "Morning Garden",
+    title: "Sunrise",
     artist: "Olexy",
     image: "album-art-2",
     audioSrc: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
   },
   {
     id: 3,
-    title: "Urban Traffic",
+    title: "City Lights",
     artist: "SergeQuadrado",
     image: "album-art-3",
     audioSrc: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
   },
   {
     id: 4,
-    title: "Cinematic",
+    title: "Adventure",
     artist: "Aleksey",
     image: "album-art-4",
     audioSrc: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
